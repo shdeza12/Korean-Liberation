@@ -1,0 +1,34 @@
+[Libraries]
+Library/
+Temp/
+Obj/
+Build/
+Logs/
+MemoryCaptures/
+
+[Visual Studio]
+.vscode/
+*.csproj
+*.unityproj
+*.sln
+*.user
+*.pidb
+*.suo
+*.userprefs
+*.booproj
+*.svd
+
+[Others]
+.DS_Store
+*.apk
+*.tmp
+*.bak
+*.old
+*.swp
+
+# JetBrains Rider
+.idea/
+
+# Cache
+*.cache
+*.log
